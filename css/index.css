@@ -6,7 +6,7 @@ body,.button,.title{font-family:"Noto Sans",sans-serif}
 .anchor{scroll-margin-top:80px}
 .portrait{border-radius:8px;overflow:hidden;background:#f5f5f5}
 .portrait svg,.publication-image svg{display:block;width:100%;height:auto}
-.publication-image{border-radius:4px;overflow:hidden;background:#f5f5f5}
+.publication-image{border-radius:8px;overflow:hidden;background:#f5f5f5}
 .publication-title{margin:0!important;font-weight:700;font-size:110%!important;color:#000!important}
 .publication-authors{color:#000}
 .publication-venue{color:#555}
@@ -18,4 +18,5 @@ a:focus-visible{outline:3px solid #3273dc;outline-offset:2px}
 .hr hr{margin:0}
 .footer{padding:2.5rem 1.5rem;font-size:.9rem}
 @media screen and (min-width:1024px){.navbar-end{float:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}}
-@media screen and (max-width:768px){.publication-image{max-width:180px}.portrait{max-width:340px;margin-inline:auto}}
+@media screen and (max-width:768px){.publication-image{max-width:420px}.portrait{max-width:340px;margin-inline:auto}}
+.research-item{margin-bottom:1.5rem}
