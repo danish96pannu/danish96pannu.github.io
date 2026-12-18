@@ -1,123 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="has-navbar-fixed-top">
 <head>
 <meta charset="utf-8">
-<title>Danish Pannu</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Danish Pannu is a CELTA-certified English teacher in Lyon with a background in science.">
-<meta property="og:title" content="Danish Pannu, English teacher in Lyon">
-<meta property="og:description" content="CELTA-certified English teacher in Lyon with a background in science.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#ffb92e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l12 7v14l-12 7-12-7V9z' fill='%23c92c12'/%3E%3Cpath d='M16 8l7 4v8l-7 4-7-4v-8z' fill='%23ffb92e'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/Cabin-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Cabin;font-weight:400;font-display:swap;src:url(fonts/Cabin-Regular.woff2) format("woff2")}
-@font-face{font-family:Cabin;font-weight:600;font-display:swap;src:url(fonts/Cabin-SemiBold.woff2) format("woff2")}
-@font-face{font-family:Cabin;font-weight:700;font-display:swap;src:url(fonts/Cabin-Bold.woff2) format("woff2")}
-:root{color-scheme:light;--sun:#ffb92e;--ink:#2b1330;--red:#c92c12;--paper:#fff}
-*{box-sizing:border-box;min-width:0}
-html{background:var(--red)}
-body{margin:0;background:var(--sun);color:var(--ink);font:400 1.125rem/1.55 Cabin,"Gill Sans","Trebuchet MS",sans-serif;overflow-x:clip}
-h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
-h1,h2,h3{font-weight:700;line-height:1.05;text-wrap:balance}
-.band{padding:clamp(44px,7vw,96px) max(6vw,20px)}
-.in{max-width:1180px;margin-inline:auto}
-
-.hero{padding-block:clamp(28px,4vw,56px);overflow:hidden}
-.hero .in>div{position:relative;z-index:1}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;min-height:min(80vh,680px)}
-h1{font-size:clamp(2.9rem,7vw,5.2rem);letter-spacing:-.02em}
-.lead{font-size:clamp(1.35rem,2.3vw,1.75rem);line-height:1.25;font-weight:600;margin-top:.7em;text-wrap:balance}
-.hero p+p{margin-top:1em;max-width:34em}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;margin-top:28px;border-radius:26px;background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none}
-.btn:hover{background:var(--red)}
-a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.btn:focus-visible{outline-color:var(--ink)}
-.mol{display:block;width:100%;height:auto;max-width:640px;margin-inline:auto;overflow:visible}
-.mol .sheet{fill:none;stroke:#f2a616;stroke-width:5;stroke-linecap:round}
-.mol text{font:700 34px Cabin,"Gill Sans",sans-serif;text-anchor:middle;dominant-baseline:central}
-
-.teach{background:var(--paper)}
-h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.01em}
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,88px);align-items:start}
-.two h2+p{margin-top:1em;max-width:32em}
-h3{font-size:1.25rem;margin-bottom:16px}
-.rows{list-style:none;border-top:3px solid var(--ink)}
-.rows li{padding:20px 0;border-bottom:1px solid #d9cfdc}
-.rows b{display:block;font-size:1.5rem;line-height:1.2}
-
-.sci{background:var(--ink);color:var(--paper)}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(28px,4vw,48px)}
-.steps div{border-top:6px solid var(--sun);padding-top:18px}
-.steps dt{font-weight:700;font-size:1.9rem;line-height:1.1;color:var(--sun)}
-.steps dd{margin-top:.6em}
-.steps dd b{display:block;font-size:1.25rem;line-height:1.25;margin-bottom:.35em}
-
-.say{background:var(--red);color:var(--paper)}
-.say .in{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}
-.say p{margin-top:.6em}
-.say .btn{margin:0;background:var(--paper);color:var(--ink)}
-.say .btn:hover{background:var(--sun)}
-.say .btn:focus-visible{outline-color:var(--paper)}
-footer{background:var(--red);color:var(--paper);padding:0 max(6vw,20px) 32px}
-
-@media(max-width:800px){
- .hero .in{grid-template-columns:minmax(0,1fr);min-height:0}
- .mol{max-width:460px}
- .two,.steps{grid-template-columns:minmax(0,1fr)}
-}
-</style>
+<title>Danish Pannu</title>
+<meta name="description" content="Danish Pannu: theoretical chemistry and energy materials. BS-MS from IISER Pune, doctoral research at ENS de Lyon.">
+<meta name="author" content="Danish Pannu">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://danish96pannu.github.io/">
+<meta property="og:title" content="Danish Pannu">
+<meta property="og:description" content="Theoretical chemistry and energy materials. BS-MS from IISER Pune, doctoral research at ENS de Lyon.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l13 14-13 14L3 16z' fill='%233273dc'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/bulma.min.css">
+<link rel="stylesheet" href="css/index.css">
 </head>
 <body>
+<nav class="navbar is-fixed-top is-light" aria-label="Main">
+  <div class="navbar-brand">
+    <button type="button" class="navbar-burger" aria-label="Menu" aria-expanded="false" aria-controls="menu" style="background:none;border:0"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+  </div>
+  <div id="menu" class="navbar-menu"><div class="navbar-end"><a class="navbar-item" href="#about">About</a><a class="navbar-item" href="#research">Research</a><a class="navbar-item" href="#education">Education</a><a class="navbar-item" href="#contact">Contact</a></div></div>
+</nav>
 <main>
-<header class="band hero"><div class="in">
-  <div>
-    <h1>Danish Pannu</h1>
-    <p class="lead">English teacher in Lyon, trained as a scientist</p>
-    <p>I'm CELTA-certified. I teach English at higher-education institutions in Lyon, and online.</p>
-    <a class="btn" href="https://www.linkedin.com/in/danish-pannu-300102b9/">Message me on LinkedIn</a>
-  </div>
-  <svg class="mol" viewBox="84 62 504 548" role="img" aria-label="A ring of six linked atoms on a honeycomb sheet. Each atom is an English word: verb, tense, tone, idiom, clause and stress.">
-    <path class="sheet" d="M-623 -320L-623 -220M-623 -320L-536 -370M-623 -220L-536 -170M-623 -20L-623 80M-623 -20L-536 -70M-623 80L-536 130M-623 280L-623 380M-623 280L-536 230M-623 380L-536 430M-623 580L-623 680M-623 580L-536 530M-623 680L-536 730M-623 880L-623 980M-623 880L-536 830M-623 980L-536 1030M-536 -370L-449 -320M-536 -170L-536 -70M-536 -170L-449 -220M-536 -70L-449 -20M-536 130L-536 230M-536 130L-449 80M-536 230L-449 280M-536 430L-536 530M-536 430L-449 380M-536 530L-449 580M-536 730L-536 830M-536 730L-449 680M-536 830L-449 880M-536 1030L-449 980M-449 -320L-449 -220M-449 -320L-363 -370M-449 -220L-363 -170M-449 -20L-449 80M-449 -20L-363 -70M-449 80L-363 130M-449 280L-449 380M-449 280L-363 230M-449 380L-363 430M-449 580L-449 680M-449 580L-363 530M-449 680L-363 730M-449 880L-449 980M-449 880L-363 830M-449 980L-363 1030M-363 -370L-276 -320M-363 -170L-363 -70M-363 -170L-276 -220M-363 -70L-276 -20M-363 130L-363 230M-363 130L-276 80M-363 230L-276 280M-363 430L-363 530M-363 430L-276 380M-363 530L-276 580M-363 730L-363 830M-363 730L-276 680M-363 830L-276 880M-363 1030L-276 980M-276 -320L-276 -220M-276 -320L-190 -370M-276 -220L-190 -170M-276 -20L-276 80M-276 -20L-190 -70M-276 80L-190 130M-276 280L-276 380M-276 280L-190 230M-276 380L-190 430M-276 580L-276 680M-276 580L-190 530M-276 680L-190 730M-276 880L-276 980M-276 880L-190 830M-276 980L-190 1030M-190 -370L-103 -320M-190 -170L-190 -70M-190 -170L-103 -220M-190 -70L-103 -20M-190 130L-190 230M-190 130L-103 80M-190 230L-103 280M-190 430L-190 530M-190 430L-103 380M-190 530L-103 580M-190 730L-190 830M-190 730L-103 680M-190 830L-103 880M-190 1030L-103 980M-103 -320L-103 -220M-103 -320L-16 -370M-103 -220L-16 -170M-103 -20L-103 80M-103 -20L-16 -70M-103 80L-16 130M-103 280L-103 380M-103 280L-16 230M-103 380L-16 430M-103 580L-103 680M-103 580L-16 530M-103 680L-16 730M-103 880L-103 980M-103 880L-16 830M-103 980L-16 1030M-16 -370L70 -320M-16 -170L-16 -70M-16 -170L70 -220M-16 -70L70 -20M-16 130L-16 230M-16 130L70 80M-16 230L70 280M-16 430L-16 530M-16 430L70 380M-16 530L70 580M-16 730L-16 830M-16 730L70 680M-16 830L70 880M-16 1030L70 980M70 -320L70 -220M70 -320L157 -370M70 -220L157 -170M70 -20L70 80M70 -20L157 -70M70 80L157 130M70 280L70 380M70 280L157 230M70 380L157 430M70 580L70 680M70 580L157 530M70 680L157 730M70 880L70 980M70 880L157 830M70 980L157 1030M157 -370L243 -320M157 -170L157 -70M157 -170L243 -220M157 -70L243 -20M157 130L157 230M157 130L243 80M157 230L243 280M157 430L157 530M157 430L243 380M157 530L243 580M157 730L157 830M157 730L243 680M157 830L243 880M157 1030L243 980M243 -320L243 -220M243 -320L330 -370M243 -220L330 -170M243 -20L243 80M243 -20L330 -70M243 80L330 130M243 280L243 380M243 280L330 230M243 380L330 430M243 580L243 680M243 580L330 530M243 680L330 730M243 880L243 980M243 880L330 830M243 980L330 1030M330 -370L417 -320M330 -170L330 -70M330 -170L417 -220M330 -70L417 -20M330 130L330 230M330 130L417 80M330 230L417 280M330 430L330 530M330 430L417 380M330 530L417 580M330 730L330 830M330 730L417 680M330 830L417 880M330 1030L417 980M417 -320L417 -220M417 -320L503 -370M417 -220L503 -170M417 -20L417 80M417 -20L503 -70M417 80L503 130M417 280L417 380M417 280L503 230M417 380L503 430M417 580L417 680M417 580L503 530M417 680L503 730M417 880L417 980M417 880L503 830M417 980L503 1030M503 -370L590 -320M503 -170L503 -70M503 -170L590 -220M503 -70L590 -20M503 130L503 230M503 130L590 80M503 230L590 280M503 430L503 530M503 430L590 380M503 530L590 580M503 730L503 830M503 730L590 680M503 830L590 880M503 1030L590 980M590 -320L590 -220M590 -320L676 -370M590 -220L676 -170M590 -20L590 80M590 -20L676 -70M590 80L676 130M590 280L590 380M590 280L676 230M590 380L676 430M590 580L590 680M590 580L676 530M590 680L676 730M590 880L590 980M590 880L676 830M590 980L676 1030M676 -370L763 -320M676 -170L676 -70M676 -170L763 -220M676 -70L763 -20M676 130L676 230M676 130L763 80M676 230L763 280M676 430L676 530M676 430L763 380M676 530L763 580M676 730L676 830M676 730L763 680M676 830L763 880M676 1030L763 980M763 -320L763 -220M763 -320L850 -370M763 -220L850 -170M763 -20L763 80M763 -20L850 -70M763 80L850 130M763 280L763 380M763 280L850 230M763 380L850 430M763 580L763 680M763 580L850 530M763 680L850 730M763 880L763 980M763 880L850 830M763 980L850 1030M850 -370L936 -320M850 -170L850 -70M850 -170L936 -220M850 -70L936 -20M850 130L850 230M850 130L936 80M850 230L936 280M850 430L850 530M850 430L936 380M850 530L936 580M850 730L850 830M850 730L936 680M850 830L936 880M850 1030L936 980M936 -320L936 -220M936 -320L1023 -370M936 -220L1023 -170M936 -20L936 80M936 -20L1023 -70M936 80L1023 130M936 280L936 380M936 280L1023 230M936 380L1023 430M936 580L936 680M936 580L1023 530M936 680L1023 730M936 880L936 980M936 880L1023 830M936 980L1023 1030M1023 -370L1109 -320M1023 -170L1023 -70M1023 -170L1109 -220M1023 -70L1109 -20M1023 130L1023 230M1023 130L1109 80M1023 230L1109 280M1023 430L1023 530M1023 430L1109 380M1023 530L1109 580M1023 730L1023 830M1023 730L1109 680M1023 830L1109 880M1023 1030L1109 980M1109 -320L1109 -220M1109 -320L1196 -370M1109 -220L1196 -170M1109 -20L1109 80M1109 -20L1196 -70M1109 80L1196 130M1109 280L1109 380M1109 280L1196 230M1109 380L1196 430M1109 580L1109 680M1109 580L1196 530M1109 680L1196 730M1109 880L1109 980M1109 880L1196 830M1109 980L1196 1030M1196 -370L1283 -320M1196 -170L1196 -70M1196 -170L1283 -220M1196 -70L1283 -20M1196 130L1196 230M1196 130L1283 80M1196 230L1283 280M1196 430L1196 530M1196 430L1283 380M1196 530L1283 580M1196 730L1196 830M1196 730L1283 680M1196 830L1283 880M1196 1030L1283 980M1283 -320L1283 -220M1283 -220L1369 -170M1283 -20L1283 80M1283 -20L1369 -70M1283 80L1369 130M1283 280L1283 380M1283 280L1369 230M1283 380L1369 430M1283 580L1283 680M1283 580L1369 530M1283 680L1369 730M1283 880L1283 980M1283 880L1369 830M1369 -170L1369 -70M1369 130L1369 230M1369 430L1369 530M1369 730L1369 830"/>
-    <g fill="#e09408" stroke="#e09408"><path d="M330 144L491 237L491 423L330 516L169 423L169 237Z" transform="translate(12 14)" fill="none" stroke-width="18"/><circle cx="342" cy="158" r="66"/><circle cx="503" cy="251" r="66"/><circle cx="503" cy="437" r="66"/><circle cx="342" cy="530" r="66"/><circle cx="181" cy="437" r="66"/><circle cx="181" cy="251" r="66"/></g>
-    <path d="M330 144L491 237L491 423L330 516L169 423L169 237ZM330 178L461 254M461 406L330 482M198 406L198 254" fill="none" stroke="#2b1330" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="330" cy="144" r="66" fill="#c92c12"/><text x="330" y="144" fill="#fff">verb</text><circle cx="491" cy="237" r="66" fill="#fff"/><text x="491" y="237" fill="#2b1330">tense</text><circle cx="491" cy="423" r="66" fill="#2b1330"/><text x="491" y="423" fill="#fff">tone</text><circle cx="330" cy="516" r="66" fill="#c92c12"/><text x="330" y="516" fill="#fff">idiom</text><circle cx="169" cy="423" r="66" fill="#fff"/><text x="169" y="423" fill="#2b1330">clause</text><circle cx="169" cy="237" r="66" fill="#2b1330"/><text x="169" y="237" fill="#fff">stress</text>
-  </svg>
-</div></header>
-
-<section class="band teach"><div class="in two">
-  <div>
-    <h2>Teaching</h2>
-    <p>CELTA is Cambridge English's certificate for teaching English to speakers of other languages.</p>
-  </div>
-  <div>
-    <h3>Where I have taught</h3>
-    <ul class="rows">
-      <li><b>ENTPE</b>École nationale des travaux publics de l'État, an engineering school near Lyon</li>
-      <li><b>Edeip</b>English classes in Lyon</li>
-      <li><b>Online</b>English lessons at a distance</li>
-    </ul>
+<section class="hero" id="about"><div class="hero-body container is-max-desktop">
+  <div class="columns is-vcentered">
+    <div class="column is-4"><div class="portrait"><svg viewBox="0 0 600 700" role="img" aria-label="Drawing of a caesium lead halide perovskite crystal cell: caesium at the corners, lead in the centre, halide ions on the faces." font-family="Noto Sans,sans-serif"><defs><radialGradient id="pa" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d69e00"/></radialGradient><radialGradient id="px" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#e05a4a"/><stop offset="1" stop-color="#a11b1b"/></radialGradient><radialGradient id="pb" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#5b6b86"/><stop offset="1" stop-color="#1d2a44"/></radialGradient></defs><circle cx="231" cy="430" r="45" fill="url(#pa)"/><text x="231" y="440" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><path d="M231 430L231 114" stroke="#b5b5b5" stroke-width="3.7"/><path d="M231 430L527 484" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="231" cy="114" r="45" fill="url(#pa)"/><text x="231" y="125" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><path d="M231 430L73 532" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="379" cy="299" r="32" fill="url(#px)"/><text x="379" y="309" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">X</text><circle cx="527" cy="484" r="45" fill="url(#pa)"/><text x="527" y="494" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><path d="M231 114L527 168" stroke="#b5b5b5" stroke-width="3.7"/><path d="M152 323L300 508L379 299Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M527 484L527 168" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="152" cy="323" r="32" fill="url(#px)"/><text x="152" y="333" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">X</text><circle cx="300" cy="508" r="32" fill="url(#px)"/><text x="300" y="518" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">X</text><path d="M152 323L300 192L379 299Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M448 377L300 508L379 299Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M231 114L73 216" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="527" cy="168" r="45" fill="url(#pa)"/><text x="527" y="178" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><path d="M448 377L300 192L379 299Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><circle cx="300" cy="350" r="38" fill="url(#pb)"/><text x="300" y="359" font-size="27" font-weight="700" text-anchor="middle" fill="#fff">Pb</text><path d="M152 323L300 508L221 401Z" fill="#3273dc" fill-opacity="0.30" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M527 484L369 586" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="73" cy="532" r="45" fill="url(#pa)"/><text x="73" y="542" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><path d="M152 323L300 192L221 401Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M448 377L300 508L221 401Z" fill="#3273dc" fill-opacity="0.38" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M73 532L73 216" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="300" cy="192" r="32" fill="url(#px)"/><text x="300" y="202" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">X</text><path d="M73 532L369 586" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="448" cy="377" r="32" fill="url(#px)"/><text x="448" y="387" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">X</text><path d="M448 377L300 192L221 401Z" fill="#3273dc" fill-opacity="0.50" stroke="#2557a7" stroke-width="2.0" stroke-linejoin="round"/><path d="M527 168L369 270" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="73" cy="216" r="45" fill="url(#pa)"/><text x="73" y="226" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><circle cx="221" cy="401" r="32" fill="url(#px)"/><text x="221" y="411" font-size="29" font-weight="700" text-anchor="middle" fill="#fff">X</text><circle cx="369" cy="586" r="45" fill="url(#pa)"/><text x="369" y="596" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text><path d="M73 216L369 270" stroke="#b5b5b5" stroke-width="3.7"/><path d="M369 586L369 270" stroke="#b5b5b5" stroke-width="3.7"/><circle cx="369" cy="270" r="45" fill="url(#pa)"/><text x="369" y="280" font-size="29" font-weight="700" text-anchor="middle" fill="#3b2c00">Cs</text></svg></div></div>
+    <div class="column">
+      <h1 class="title">Hello, I'm Danish Pannu</h1>
+      <div class="content">
+        <p>I trained in theoretical chemistry and live in Lyon, France. My research has used computer simulations to study materials for energy: how ions move through solar-cell crystals, and how organic compounds behave in batteries.</p>
+        <p>I did my undergraduate and master's studies (BS-MS) at <a href="https://www.iiserpune.ac.in/">IISER Pune</a> in India, finishing with an MS thesis on perovskites. I then spent four years on doctoral research at <a href="https://www.ens-lyon.fr/en/">ENS de Lyon</a>, with IFP Energies nouvelles and Groupe PSA.</p>
+        <div class="buttons">
+          <a class="button is-light" href="https://www.linkedin.com/in/danish-pannu-300102b9/"><span class="icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 1h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zm1.2 5.3v6.4h2V6.3zM4.2 3.2a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zM6.6 6.3v6.4h2V9.5c0-.9.3-1.6 1.2-1.6s1 .8 1 1.6v3.2h2V9.100c0-1.900-.9-2.950-2.400-2.950-1 0-1.500.5-1.800 1V6.300z" fill-rule="evenodd"/></svg></span><span>LinkedIn</span></a>
+          <a class="button is-light" href="https://dr.iiserpune.ac.in/handle/123456789/3043"><span class="icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h6l4 4v10H3zM9 2.2V5h2.8zM5 8v1h6V8zm0 3v1h6v-1z" fill-rule="evenodd"/></svg></span><span>MS thesis</span></a>
+        </div>
+      </div>
+    </div>
   </div>
 </div></section>
-
-<section class="band sci"><div class="in">
-  <h2>Before teaching, I worked in science</h2>
-  <dl class="steps">
-    <div><dt>2014 to 2019</dt><dd><b>IISER Pune, India</b>BS-MS degree at the Indian Institute of Science Education and Research.</dd></div>
-    <div><dt>From 2019</dt><dd><b>École normale supérieure de Lyon</b>Four years of industry-funded doctoral research in theoretical chemistry, with IFP Energies nouvelles.</dd></div>
-    <div><dt>The topic</dt><dd><b>Better batteries, on a computer</b>I modelled organic compounds for redox flow batteries, which store energy in tanks of liquid.</dd></div>
-  </dl>
-</div></section>
-
-<section class="band say"><div class="in">
-  <div>
-    <h2>Say hello</h2>
-    <p>Write to me about lessons, courses or teaching work.</p>
+<div class="hr"><div class="container"><hr></div></div>
+<section class="section"><div class="container is-max-desktop">
+  <h2 class="title is-3 anchor" id="research">Research</h2>
+  <div class="columns">
+    <div class="column is-2"><div class="publication-image"><svg viewBox="0 0 300 230" role="img" aria-label="Diagram of a redox flow battery: two tanks of liquid pumped through a central cell."><g fill="none" stroke="#7a7a7a" stroke-width="7" stroke-linejoin="round"><path d="M55 62V30H128V72M55 168V200H128V158M245 62V30H172V72M245 168V200H172V158"/></g><g stroke="#4a4a4a" stroke-width="3"><rect x="18" y="60" width="74" height="110" rx="10" fill="#fff"/><rect x="208" y="60" width="74" height="110" rx="10" fill="#fff"/></g><path d="M20 92h70v66a10 10 0 0 1-10 10H30a10 10 0 0 1-10-10Z" fill="#e0a100"/><path d="M210 92h70v66a10 10 0 0 1-10 10h-50a10 10 0 0 1-10-10Z" fill="#3273dc"/><rect x="112" y="70" width="38" height="90" fill="#f2c94c"/><rect x="150" y="70" width="38" height="90" fill="#7ba7ea"/><path d="M150 64V166" stroke="#b22222" stroke-width="5" stroke-dasharray="9 5"/><rect x="112" y="70" width="76" height="90" fill="none" stroke="#4a4a4a" stroke-width="3"/><g fill="#fff" stroke="#4a4a4a" stroke-width="3"><circle cx="92" cy="200" r="13"/><circle cx="208" cy="200" r="13"/></g><path d="M88 193l10 7-10 7ZM212 193l-10 7 10 7Z" fill="#4a4a4a"/></svg></div></div>
+    <div class="column"><div class="content">
+      <h3 class="publication-title">Organic compounds for redox flow batteries</h3>
+      <div class="publication-venue">ENS de Lyon, with IFP Energies nouvelles and Groupe PSA, from 2019 <em>Doctoral research</em></div>
+      <p class="publication-description">Computational modelling of organic compounds for redox flow batteries, which store energy in tanks of liquid. The work was funded by industry.</p>
+    </div></div>
   </div>
-  <a class="btn" href="https://www.linkedin.com/in/danish-pannu-300102b9/">Message me on LinkedIn</a>
+  <div class="columns">
+    <div class="column is-2"><div class="publication-image"><svg viewBox="0 0 300 230" role="img" aria-label="Drawing of a caesium lead halide perovskite crystal cell: caesium at the corners, lead in the centre, halide ions on the faces." font-family="Noto Sans,sans-serif"><defs><radialGradient id="ta" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d69e00"/></radialGradient><radialGradient id="tx" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#e05a4a"/><stop offset="1" stop-color="#a11b1b"/></radialGradient><radialGradient id="tb" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#5b6b86"/><stop offset="1" stop-color="#1d2a44"/></radialGradient></defs><circle cx="124" cy="145" r="19" fill="url(#ta)"/><path d="M124 145L124 28" stroke="#b5b5b5" stroke-width="1.4"/><path d="M124 145L234 164" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="124" cy="28" r="19" fill="url(#ta)"/><path d="M124 145L66 182" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="179" cy="96" r="14" fill="url(#tx)"/><circle cx="234" cy="164" r="19" fill="url(#ta)"/><path d="M124 28L234 48" stroke="#b5b5b5" stroke-width="1.4"/><path d="M95 105L150 173L179 96Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M234 164L234 48" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="95" cy="105" r="14" fill="url(#tx)"/><circle cx="150" cy="173" r="14" fill="url(#tx)"/><path d="M95 105L150 57L179 96Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M205 125L150 173L179 96Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M124 28L66 66" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="234" cy="48" r="19" fill="url(#ta)"/><path d="M205 125L150 57L179 96Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><circle cx="150" cy="115" r="16" fill="url(#tb)"/><path d="M95 105L150 173L121 134Z" fill="#3273dc" fill-opacity="0.30" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M234 164L176 202" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="66" cy="182" r="19" fill="url(#ta)"/><path d="M95 105L150 57L121 134Z" fill="#3273dc" fill-opacity="0.42" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M205 125L150 173L121 134Z" fill="#3273dc" fill-opacity="0.38" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M66 182L66 66" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="150" cy="57" r="14" fill="url(#tx)"/><path d="M66 182L176 202" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="205" cy="125" r="14" fill="url(#tx)"/><path d="M205 125L150 57L121 134Z" fill="#3273dc" fill-opacity="0.50" stroke="#2557a7" stroke-width="0.7" stroke-linejoin="round"/><path d="M234 48L176 85" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="66" cy="66" r="19" fill="url(#ta)"/><circle cx="121" cy="134" r="14" fill="url(#tx)"/><circle cx="176" cy="202" r="19" fill="url(#ta)"/><path d="M66 66L176 85" stroke="#b5b5b5" stroke-width="1.4"/><path d="M176 202L176 85" stroke="#b5b5b5" stroke-width="1.4"/><circle cx="176" cy="85" r="19" fill="url(#ta)"/></svg></div></div>
+    <div class="column"><div class="content">
+      <h3 class="publication-title">Ion transport in caesium lead halide perovskites</h3>
+      <div class="publication-authors">Danish Kaur Pannu</div>
+      <div class="publication-venue">IISER Pune, April 2019 <em>MS thesis</em></div>
+      <p class="publication-description">Perovskite solar cells are efficient and cheap to make, but they wear out quickly. One suspected cause is ions moving through the crystal. This thesis calculates the energy barriers for that movement in CsPbX₃ (X = Cl, Br, I), and how they change with the ion and the crystal phase.</p>
+      <a href="https://dr.iiserpune.ac.in/handle/123456789/3043">Thesis record</a>
+    </div></div>
+  </div>
+</div></section>
+<div class="hr"><div class="container"><hr></div></div>
+<section class="section"><div class="container is-max-desktop">
+  <h2 class="title is-3 anchor" id="education">Education</h2>
+  <div class="content">
+    <h3 class="publication-title">École normale supérieure de Lyon, France</h3>
+    <div class="publication-venue">From 2019, four years</div>
+    <p class="publication-description">Doctoral research in theoretical chemistry.</p>
+    <h3 class="publication-title">Indian Institute of Science Education and Research (IISER), Pune, India</h3>
+    <div class="publication-venue">2014 to 2019</div>
+    <p class="publication-description">BS-MS degree, with an MS thesis in 2018 to 2019.</p>
+  </div>
+</div></section>
+<div class="hr"><div class="container"><hr></div></div>
+<section class="section"><div class="container is-max-desktop">
+  <h2 class="title is-3 anchor" id="contact">Contact</h2>
+  <div class="content"><p>You can reach me on <a href="https://www.linkedin.com/in/danish-pannu-300102b9/">LinkedIn</a>.</p></div>
 </div></section>
 </main>
-<footer><div class="in">Danish Pannu, Lyon, France</div></footer>
+<footer class="footer"><div class="content has-text-centered"><p>Layout from <a href="https://kulbir-singh-ahluwalia.com/">Kulbir Singh Ahluwalia's site</a>, which is based on <a href="https://keunhong.com/">keunhong.com</a>.</p></div></footer>
+<script>
+{const b=document.querySelector('.navbar-burger'),m=document.getElementById('menu');
+const set=o=>{b.classList.toggle('is-active',o);m.classList.toggle('is-active',o);b.setAttribute('aria-expanded',o)};
+b.onclick=()=>set(!m.classList.contains('is-active'));m.onclick=()=>set(false)}
+</script>
 </body>
 </html>
